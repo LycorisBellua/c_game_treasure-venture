@@ -1,6 +1,8 @@
 - Remove a maximum of macros from the header.
 - Remove unused libc headers.
-- Consider adding colors to text and maybe boldness and stuff like that.
+- src/game/cmd/play.c is too hardcoded. The minigame info needs to belong to a 
+map file.
+- The way I write save files could be improved too.
 
 --------------------------------------------------------------------------------
 
@@ -27,3 +29,6 @@ about the mansion exterior description:
 Remove the need for this temporary fix. The geo_aff should be described without 
 being hardcoded, a bit like an event.
 ```
+
+EXTRA FEATURES
+- Consider adding colors to text and maybe boldness and stuff like that.
